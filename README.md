@@ -20,6 +20,7 @@ Each entry is written so it can be handed straight to a coding agent.
 | Date | Note | Source |
 | --- | --- | --- |
 | 2026-12-21 | [17 design polish tips for a coding agent](notes/2026-12-21-design-polish-tips.md) | Instagram, @charles.unemployed |
+| 2026-12-21 | [Motion director: four rules, packaged as a skill](notes/2026-12-21-motion-director.md) | Instagram, @b.w.pawan |
 
 ## Adding to this
 
